@@ -11,7 +11,7 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more information, without redundant steps , img tags should work| L |
 | 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
 | 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
-| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, and group them | M |
+| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, :Public or private | M |
 | 7 | As an author, posts I create can be private to my friends | 4 | 1 | Design for the privacy issues,  | M |
 | 8 | As an author, I can share other author’s public posts | 1 | 1 | Driver should be able to see the request before accepting  | L |
 | 9 | As an author, I can re-share other author’s friend posts to my friends | 2 | 1 | Make a payment to be acknowledged by rider  | L |
