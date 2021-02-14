@@ -29,7 +29,7 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 15 | As an author, I want to pull in my github activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | this is design for user to track their activity to their stream timeline, Also we should be able to track data from git hub | L |
 | 16 | As an author, I want to post posts to my “stream” | 4 | 1 |This is the base feature for author to post their time line in stream page | L |
 | 17 | As an author, I want to delete my own public posts.| 2 | 1 | Author could delete their original post from database  | L |
-| 18 | As an author, I want to befriend local authors | 2 | 1 |  Author need to add friends with other authors, the base required for them retweet their post to friends | M |
+| 18 | As an author, I want to befriend local authors | 2 | 1 |  Author need to add friends with other authors, and they accept the friend request, Follow means friend another author without an accept friend request | M |
 | 19 | As an author, I want to befriend remote authors. | 2 | 2 | The next fundamental interaction with other group's server | H |
 | 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 1 | To protect author's privacy   | M |
 | 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 2 | 1 | Base feature for data base track likes number | M |
@@ -54,7 +54,7 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 40 | As a server admin, I can limit nodes connecting to me via authentication. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 | Private post only readable by share URI, and not listed in public chanel | L |
+| 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 | This mystery post only readable by share URI, and not listed in anywhere | L |
 | 1.1 |As a author i want to a fundamental post page  | 2 | 1 |we need to have feature likes, label public/private/friends only, other features can be added according to later user story | L |
 | 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
 | 15.1 |As a author i want to have a stream page  | 2 | 1 | helper feature design for user story No.15, authors need a stream page to track their activities | L |
