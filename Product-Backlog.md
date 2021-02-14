@@ -22,10 +22,10 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
 | 15 | As an author, I want to pull in my github activity to my “stream” | 3 | 2 | this is the base for user to start the app within his/her account| L |
 | 16 | As an author, I want to post posts to my “stream” | 2 | 2 | Database for Driver/ Customer, unique is required for them to log in without confict| L |
-| 17 |As an author, I want to delete my own public posts.| 2 | 2 | which can save the user time. Set the view to clickable  | L |
+| 17 | As an author, I want to delete my own public posts.| 2 | 2 | which can save the user time. Set the view to clickable  | L |
 | 18 | As an author, I want to befriend local authors | 2 | 2 |  Rider need to know their current status. Make the status is readable by getter | M |
 | 19 | As an author, I want to befriend remote authors. | 2 | 2 | estimate fare according to the distance of the ride | H |
-| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | L |
+| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 2 | To prevent the situation of disconnected to the internet   | M |
 | 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 5 | 2 | To prevent the situation of disconnected to the internet   | M |
 | 22 | As an author, comments on friend posts are private only to me the original author. | 8 | 2 | to be able to find the route using google map package and preview the selected location on the map | H |
 | 23 | As an author, I want un-befriend local and remote authors | 8 | 2 | to be able to know the location of the request so that the driver can decide whether or not accept the request | H |
