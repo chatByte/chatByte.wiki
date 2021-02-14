@@ -13,3 +13,6 @@ Download MongoDB on Mac OS:
 
 Youtube for MongoDB on Windows:
 * https://www.youtube.com/watch?v=pWbMrx5rVBE
+
+Methods to store and share MongoDB database:
+* https://stackoverflow.com/questions/35119959/how-to-share-database-created-by-mongodb
