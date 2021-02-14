@@ -6,7 +6,7 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
-| US 01.01.01 | As a rider, I want to request rides between two locations | 8 | 1 | To help the rider to check the information.Map information need to be located | H |
+| US 01.01.01 |As an author I want to make public posts.| 8 | 1 | To help the rider to check the information.Map information need to be located | H |
 | US 04.01.01 | As a driver, I want to browse and search for open requests by geo-location. | 8 | 1 |  To help the driver to check the request by themself | H |
 | US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in | 3 | 1 | help them to take next step and make decison| M |
 | US 01.02.01 | As a rider, I want to see the current request I have open. | 2 | 1 | Look up the current info to help them communicate | L |
