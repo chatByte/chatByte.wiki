@@ -53,8 +53,8 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 40 | As a server admin, I can limit nodes connecting to me via authentication. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 41 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 42 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 |  | L |
+| 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 | Private post only readable by share URI, and not listed in public chanel | L |
 | 1.1 |As a author i want to a fundamental post page  | 2 | 1 |we need to have feature likes, label public/private/friends only, other features can be added according to later user story | L |
 | 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
 | 15.1 |As a author i want to have a stream page  | 2 | 1 | helper feature design for user story No.15, authors need a stream page to track their activities | L |
