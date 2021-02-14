@@ -6,8 +6,8 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
-| 1 |As an author I want to make public posts.| 8 | 1 | To help the rider to check the information.Map information need to be located | H |
-| 2 | As an author I want to edit public posts. | 8 | 1 |  To help the driver to check the request by themself | H |
+| 1 |As an author I want to make public posts.| 5 | 1 | To help the author to post the information | M |
+| 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit  the information by themself, finished after the id 1 | H |
 | 3 | As an author, posts I create can link to images.| 3 | 1 | help them to take next step and make decison| M |
 | 4 |  posts I create can be images | 2 | 1 | Look up the current info to help them communicate | L |
 | 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
