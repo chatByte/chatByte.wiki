@@ -8,7 +8,7 @@ Italic means  we can do it in the project part 2.
 
 Estimated Size: 1, 2, 3, 5, 8 (story point)
 
-Finished 1-35 author's info, ?? delete later; Haven't check grammar yet, and need to have peer review
+Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and need to have peer review
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
@@ -47,14 +47,14 @@ Finished 1-35 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 33 | As an author, I want to like posts that I can access | 2 | 1 | this is a similar requirement with 1.1 | L |
 | 34 | As an author, my server will know about my friends | 2 | 1 | Fundamental requirement for authors set visibility and chat | L |
 | 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 1 | only if two authors follows each others count as friend | L |
-| 36 | As an author, I want to know if I have friend requests. | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 37 | As an author I should be able to browse the public posts of everyone | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 36 | As an author, I want to know if I have friend requests. | 2 | 1 | Author will add friend/follow request, once they agree with it | L |
+| 37 | As an author I should be able to browse the public posts of everyone | 5 | 1 | there should be a channel , that everyone can share post on it| M |
 | 38 | As a server admin, I want to be able to add nodes to share with | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 40 | As a server admin, I can limit nodes connecting to me via authentication. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 41 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 42 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 42 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 |  | L |
 | 1.1 |As a author i want to a fundamental post page  | 2 | 1 |we need to have feature likes, label public/private/friends only, other features can be added according to later user story | L |
 | 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
 | 15.1 |As a author i want to have a stream page  | 2 | 1 | helper feature design for user story No.15, authors need a stream page to track their activities | L |
