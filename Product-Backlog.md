@@ -1,6 +1,8 @@
 Priority:    1 = must do,    2 = should do,    3 = could do
 
 Risk Level: L = Low, M = Medium, H = High
+ID means the user story sequential number listed in the project part 1, Ex. ID 8 means no 8 user story, 8.1 means the first helper story to implement no.8
+Italic means  we can do it in the project part 2.
 
 Estimated Size: 1, 2, 3, 5, 8 (story point)
 
@@ -11,13 +13,13 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more information, without redundant steps , img tags should work| L |
 | 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
 | 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
-| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, :Public or private | M |
+| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, Public or private | M |
 | 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues,  We can set label to block specific group | L |
-| 8 | As an author, I can share other author’s public posts | 1 | 1 | Driver should be able to see the request before accepting  | L |
-| 9 | As an author, I can re-share other author’s friend posts to my friends | 4 | 1 | Help authors to communicate each others easily, but we need to design a chat window for this feature | L |
-| 10 | As an author, posts I make can be in simple plain text | 5 | 1 |  To be able to make payment | M |
-| 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Add new payment to the database to update profile. To be able to receive payment  | M |
-| 12 | As an author, I want a consistent identity per server | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
+| 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors to communicate each others easily, but we need to design a chat window for this feature   | L |
+| 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | similar to the feature sharing to others, If author can see a post he should be able to send it to someone else that is his friend (they follows him).  | L |
+| 10 | As an author, posts I make can be in simple plain text | 1 | 1 |  To be able to make basic post, this is the basic design feature | L |
+| 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Easier for user to follow the format  | M |
+| _12_ | As an author, I want a consistent identity per server | 2 | 1 | Good way to keep security, and help others recognizes it, We can solve it later  | L |
 | 13 | As a server admin, I want to host multiple authors on my server | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
 | 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
 | 15 | As an author, I want to pull in my github activity to my “stream” | 3 | 2 | this is the base for user to start the app within his/her account| L |
@@ -49,6 +51,8 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 41 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 42 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
+
 
 
 
