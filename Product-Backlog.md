@@ -8,9 +8,11 @@ Italic means  we can do it in the project part 2.
 
 Estimated Size: 1, 2, 3, 5, 8 (story point)
 
+Finished 1-25 author's info, ?? delete later; Haven't check grammar yet, and need to have peer review
+
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
-| 1 | As an author I want to make public posts.| 5 | 1 | To help the author to post the information, we must build the basic frame work first | H |
+| 1 | As an author I want to make public posts.| 5 | 1 | To help the author to post the information, we must build the basic frame work first, divided into smaller user story listed at the end | H |
 | 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit  the information by themselves, finish after the id 1 | L |
 | 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more information, without redundant steps , img tags should work| L |
 | 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
@@ -20,21 +22,21 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors to communicate each others easily, but we need to design a chat window for this feature   | L |
 | 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | similar to the feature sharing to others, If author can see a post he should be able to send it to someone else that is his friend (they follows him).  | L |
 | 10 | As an author, posts I make can be in simple plain text | 1 | 1 |  To be able to make basic post, this is the basic design feature | L |
-| 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Easier for user to follow the format  | M |
-| _12_ | As an author, I want a consistent identity per server | 2 | 1 | Good way to keep security, and help others recognizes it, We can solve it later  | L |
+| 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Easier for user to follow the common mark down format  | M |
+| 12 | As an author, I want a consistent identity per server | 2 | 2 | Good way to keep security, and help others recognizes it, We can solve it later  | L |
 | 13 | As a server admin, I want to host multiple authors on my server | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
 | 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
-| 15 | As an author, I want to pull in my github activity to my “stream” | 3 | 2 | this is the base for user to start the app within his/her account| L |
-| 16 | As an author, I want to post posts to my “stream” | 2 | 2 | Database for Driver/ Customer, unique is required for them to log in without confict| L |
-| 17 | As an author, I want to delete my own public posts.| 2 | 2 | which can save the user time. Set the view to clickable  | L |
-| 18 | As an author, I want to befriend local authors | 2 | 2 |  Rider need to know their current status. Make the status is readable by getter | M |
-| 19 | As an author, I want to befriend remote authors. | 2 | 2 | estimate fare according to the distance of the ride | H |
-| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 2 | To prevent the situation of disconnected to the internet   | M |
-| 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 5 | 2 | To prevent the situation of disconnected to the internet   | M |
-| 22 | As an author, comments on friend posts are private only to me the original author. | 8 | 2 | to be able to find the route using google map package and preview the selected location on the map | H |
-| 23 | As an author, I want un-befriend local and remote authors | 8 | 2 | to be able to know the location of the request so that the driver can decide whether or not accept the request | H |
-| 24 | As an author, I want to be able to use my web-browser to manage my profile | 1 | 3 | User can edit their contact information once they changing their phone number or for new registration  | L |
-| 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 1 | 3 | Add new rating to database | L |
+| 15 | As an author, I want to pull in my github activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | this is design for user to track their activity to their stream timeline, Also we should be able to track data from git hub | L |
+| 16 | As an author, I want to post posts to my “stream” | 4 | 1 |This is the base feature for author to post their time line in stream page | L |
+| 17 | As an author, I want to delete my own public posts.| 2 | 1 | Author could delete their original post from database  | L |
+| 18 | As an author, I want to befriend local authors | 2 | 1 |  Author need to add friends with other authors, the base required for them retweet their post to friends | M |
+| 19 | As an author, I want to befriend remote authors. | 2 | 2 | The next fundamental interaction with other group's server | H |
+| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 1 | To protect author's privacy   | M |
+| 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 2 | 1 | Base feature for data base track likes number | M |
+| 22 | As an author, comments on friend posts are private only to me the original author. | 3 | 1 | comment can be only read by original author and the commenter | L |
+| 23 | As an author, I want un-befriend local and remote authors | 4 | 1 | The fundamental feature design for add/delete friend feature, divided into smaller user story listed at the end | H |
+| 24 | As an author, I want to be able to use my web-browser to manage my profile | 5 | 1 | User can edit their profile information once they log into their account, divided into smaller user story listed at the end | H |
+| 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 2 | 1 | update new post to database | L |
 | 26 | As a server admin, I want to be able add, modify, and remove authors. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 3 | this is the base for user to start the app within his/her account | L |
@@ -53,7 +55,14 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 41 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 42 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 1.1 |As a author i want to a fundamental post page  | 2 | 1 |we need to have feature likes, label public/private/friends only, other features can be added according to later user story | L |
 | 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
+| 15.1 |As a author i want to have a stream page  | 2 | 1 | helper feature design for user story No.15, authors need a stream page to track their activities | L |
+| 23.1 |As a author i want to have a descent friends management feature | 3 | 1 | Be able to help author add/delete friends label to other authors and link to the data base | L |
+| 24.1 | As an author, I want to be sign up | 1 | 1 | User can sign up  into their account | L |
+| 24.1 | As an author, I want to be log in to the account | 1 | 1 | User can log in  into their account | L |
+| 24.1 | As an author, I want to log out | 1 | 1 | User can log out into their account | L |
+| 24.1 | As an author, I want to be able fill up basic information, while sign up | 1 | 1 | Save users time, and we can link to the profile page to save time | L |
 
 
 
