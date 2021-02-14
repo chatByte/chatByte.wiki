@@ -4,7 +4,7 @@ Welcome to the chatByte wiki!
 ....
   
 ## project
-* [Product Backlog]()
+* [Product Backlog](https://github.com/chatByte/chatByte/wiki/User-product-backlog/_edit)
 * [User Interface Mockups]()
 
 ## Meeting reports
