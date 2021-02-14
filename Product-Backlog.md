@@ -6,13 +6,13 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
-| 1 |As an author I want to make public posts.| 5 | 1 | To help the author to post the information | M |
-| 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit  the information by themself, finished after the id 1 | H |
-| 3 | As an author, posts I create can link to images.| 3 | 1 | help them to take next step and make decison| M |
-| 4 |  posts I create can be images | 2 | 1 | Look up the current info to help them communicate | L |
+| 1 | As an author I want to make public posts.| 5 | 1 | To help the author to post the information, we must build the basic frame work first | H |
+| 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit  the information by themselves, finish after the id 1 | L |
+| 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more information, without redundant steps , img tags should work| L |
+| 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
 | 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
-| 6 | As an author, posts I create can be private to another author | 2 | 1 | Rider should be able to cancel ride when the driver has not picked rider, so that rider could regret | M |
-| 7 | As an author, posts I create can be private to my friends | 4 | 1 | Build money management the system for both driver and user link to people database | M |
+| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, and group them | M |
+| 7 | As an author, posts I create can be private to my friends | 4 | 1 | Design for the privacy issues,  | M |
 | 8 | As an author, I can share other author’s public posts | 1 | 1 | Driver should be able to see the request before accepting  | L |
 | 9 | As an author, I can re-share other author’s friend posts to my friends | 2 | 1 | Make a payment to be acknowledged by rider  | L |
 | 10 | As an author, posts I make can be in simple plain text | 5 | 1 |  To be able to make payment | M |
