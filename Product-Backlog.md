@@ -8,7 +8,7 @@ Italic means  we can do it in the project part 2.
 
 Estimated Size: 1, 2, 3, 5, 8 (story point)
 
-Finished 1-25 author's info, ?? delete later; Haven't check grammar yet, and need to have peer review
+Finished 1-35 author's info, ?? delete later; Haven't check grammar yet, and need to have peer review
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
@@ -41,12 +41,12 @@ Finished 1-25 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 29 | As a server admin, I want a restful interface for most operations | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 30 | As an author, other authors cannot modify my public post | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 32 | As an author, I want to comment on posts that I can access | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 33 | As an author, I want to like posts that I can access | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 34 | As an author, my server will know about my friends | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 30 | As an author, other authors cannot modify my public post | 2 | 1 | this is the base for  checking authors' identity, before author take action | L |
+| 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 1 | similar to id 30, only creator author can modify their post among authors  | L |
+| 32 | As an author, I want to comment on posts that I can access | 1 | 1 | Author should be able to comment on other post | L |
+| 33 | As an author, I want to like posts that I can access | 2 | 1 | this is a similar requirement with 1.1 | L |
+| 34 | As an author, my server will know about my friends | 2 | 1 | Fundamental requirement for authors set visibility and chat | L |
+| 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 1 | only if two authors follows each others count as friend | L |
 | 36 | As an author, I want to know if I have friend requests. | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 37 | As an author I should be able to browse the public posts of everyone | 2 | 3 | this is the base for user to start the app within his/her account | L |
 | 38 | As a server admin, I want to be able to add nodes to share with | 2 | 3 | this is the base for user to start the app within his/her account | L |
