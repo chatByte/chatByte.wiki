@@ -7,3 +7,6 @@ Database:
 
 Mango DB: Nosql or SQL
 Sqlite;
+
+Download MongDB:
+* https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
