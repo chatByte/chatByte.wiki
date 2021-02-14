@@ -6,33 +6,53 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
-| US 01.01.01 |As an author I want to make public posts.| 8 | 1 | To help the rider to check the information.Map information need to be located | H |
-| US 04.01.01 | As a driver, I want to browse and search for open requests by geo-location. | 8 | 1 |  To help the driver to check the request by themself | H |
-| US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in | 3 | 1 | help them to take next step and make decison| M |
-| US 01.02.01 | As a rider, I want to see the current request I have open. | 2 | 1 | Look up the current info to help them communicate | L |
-| US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request | 5 | 1 | Help rider and driver contact each other | M |
-| US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up. | 2 | 1 | Rider should be able to cancel ride when the driver has not picked rider, so that rider could regret | M |
-| US 05.01.01 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion | 4 | 1 | Build money management the system for both driver and user link to people database | M |
-| US 05.02.01 | As a driver, I want to view the currently active request | 1 | 1 | Driver should be able to see the request before accepting  | L |
-| US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment. | 2 | 1 | Make a payment to be acknowledged by rider  | L |
-| US 08.01.01 | As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. | 5 | 1 |  To be able to make payment | M |
-| US 08.02.01 | As a driver I want to scan my rider's QR-Bucks to get paid! | 3 | 1 | Add new payment to the database to update profile. To be able to receive payment  | M |
-| US 1.10.01 | As a rider, I want to see the driver's profile and ratings. | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
-| US 01.04.01 | As a rider, I want to cancel requests. | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
-| US 12.01.01 | As an unauthorized rider/driver I want to create a new account | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
-| US 12.01.02 | unauthorized rider/driver log in | 3 | 2 | this is the base for user to start the app within his/her account| L |
-| US 03.01.01 | As a user, I want a profile with a unique username and my contact information. | 2 | 2 | Database for Driver/ Customer, unique is required for them to log in without confict| L |
-| US 03.03.01 | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. | 2 | 2 | which can save the user time. Set the view to clickable  | L |
-| US 01.03.01 | As a rider, I want to be notified if my request is accepted. | 2 | 2 |  Rider need to know their current status. Make the status is readable by getter | M |
-| US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. | 2 | 2 | estimate fare according to the distance of the ride | H |
-| US 05.03.01 | As a driver, I want to be notified if my ride offer was accepted. | 2 | 2 | To help the driver to make decision  | L |
-| US 06.01.01 | As a driver, I want to see requests that I already accepted while offline. | 5 | 2 | To prevent the situation of disconnected to the internet   | M |
-| US 06.02.01 | As a rider, I want to see the current request, even if I am offline | 5 | 2 | Make sure save request locally to prevent disconnection   | M |
-| US 07.01.01 | As a rider, I want to specify a start and end geo locations on a map for a request. | 8 | 2 | to be able to find the route using google map package and preview the selected location on the map | H |
-| US 07.02.01 | As a driver, I want to view start and end geo locations on a map for a request. | 8 | 2 | to be able to know the location of the request so that the driver can decide whether or not accept the request | H |
-| US 03.02.01 | As a user, I want to edit the contact information in my profile | 1 | 3 | User can edit their contact information once they changing their phone number or for new registration  | L |
-| US 1.11.01 | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. | 1 | 3 | Add new rating to database | L |
-| US 12.01.03 | authorized rider/driver log out | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 1 |As an author I want to make public posts.| 8 | 1 | To help the rider to check the information.Map information need to be located | H |
+| 2 | As an author I want to edit public posts. | 8 | 1 |  To help the driver to check the request by themself | H |
+| 3 | As an author, posts I create can link to images.| 3 | 1 | help them to take next step and make decison| M |
+| 4 |  posts I create can be images | 2 | 1 | Look up the current info to help them communicate | L |
+| 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
+| 6 | As an author, posts I create can be private to another author | 2 | 1 | Rider should be able to cancel ride when the driver has not picked rider, so that rider could regret | M |
+| 7 | As an author, posts I create can be private to my friends | 4 | 1 | Build money management the system for both driver and user link to people database | M |
+| 8 | As an author, I can share other author’s public posts | 1 | 1 | Driver should be able to see the request before accepting  | L |
+| 9 | As an author, I can re-share other author’s friend posts to my friends | 2 | 1 | Make a payment to be acknowledged by rider  | L |
+| 10 | As an author, posts I make can be in simple plain text | 5 | 1 |  To be able to make payment | M |
+| 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Add new payment to the database to update profile. To be able to receive payment  | M |
+| 12 | As an author, I want a consistent identity per server | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
+| 13 | As a server admin, I want to host multiple authors on my server | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
+| 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
+| 15 | As an author, I want to pull in my github activity to my “stream” | 3 | 2 | this is the base for user to start the app within his/her account| L |
+| 16 | As an author, I want to post posts to my “stream” | 2 | 2 | Database for Driver/ Customer, unique is required for them to log in without confict| L |
+| 17 |As an author, I want to delete my own public posts.| 2 | 2 | which can save the user time. Set the view to clickable  | L |
+| 18 | As an author, I want to befriend local authors | 2 | 2 |  Rider need to know their current status. Make the status is readable by getter | M |
+| 19 | As an author, I want to befriend remote authors. | 2 | 2 | estimate fare according to the distance of the ride | H |
+| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | L |
+| 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 5 | 2 | To prevent the situation of disconnected to the internet   | M |
+| 22 | As an author, comments on friend posts are private only to me the original author. | 8 | 2 | to be able to find the route using google map package and preview the selected location on the map | H |
+| 23 | As an author, I want un-befriend local and remote authors | 8 | 2 | to be able to know the location of the request so that the driver can decide whether or not accept the request | H |
+| 24 | As an author, I want to be able to use my web-browser to manage my profile | 1 | 3 | User can edit their contact information once they changing their phone number or for new registration  | L |
+| 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 1 | 3 | Add new rating to database | L |
+| 26 | As a server admin, I want to be able add, modify, and remove authors. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 29 | As a server admin, I want a restful interface for most operations | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 30 | As an author, other authors cannot modify my public post | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 32 | As an author, I want to comment on posts that I can access | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 33 | As an author, I want to like posts that I can access | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 34 | As an author, my server will know about my friends | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 36 | As an author, I want to know if I have friend requests. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 37 | As an author I should be able to browse the public posts of everyone | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 38 | As a server admin, I want to be able to add nodes to share with | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 40 | As a server admin, I can limit nodes connecting to me via authentication. | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 41 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 42 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 3 | this is the base for user to start the app within his/her account | L |
+
+
+
+
 
 Total Story Point: 93
 
