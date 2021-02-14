@@ -12,9 +12,9 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
 | 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
 | 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, :Public or private | M |
-| 7 | As an author, posts I create can be private to my friends | 4 | 1 | Design for the privacy issues,  | M |
+| 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues,  We can set label to block specific group | L |
 | 8 | As an author, I can share other author’s public posts | 1 | 1 | Driver should be able to see the request before accepting  | L |
-| 9 | As an author, I can re-share other author’s friend posts to my friends | 2 | 1 | Make a payment to be acknowledged by rider  | L |
+| 9 | As an author, I can re-share other author’s friend posts to my friends | 4 | 1 | Help authors to communicate each others easily, but we need to design a chat window for this feature | L |
 | 10 | As an author, posts I make can be in simple plain text | 5 | 1 |  To be able to make payment | M |
 | 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Add new payment to the database to update profile. To be able to receive payment  | M |
 | 12 | As an author, I want a consistent identity per server | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
