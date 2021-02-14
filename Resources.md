@@ -8,5 +8,5 @@ Database:
 Mango DB: Nosql or SQL
 Sqlite;
 
-Download MongDB:
+Download MongDB on Mac OS:
 * https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
