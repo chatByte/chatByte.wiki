@@ -1,7 +1,7 @@
 Welcome to the chatByte wiki!
 
 ## **Team Members**
-....
+https://github.com/Jeremy0818
   
 ## project
 * [Product Backlog](https://github.com/chatByte/chatByte/wiki/Product-Backlog)
