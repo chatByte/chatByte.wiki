@@ -12,16 +12,16 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
-| 1 | As an author I want to make public posts.| 5 | 1 | To help the author to post the information, we must build the basic frame work first, divided into smaller user story listed at the end | H |
-| 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit  the information by themselves, finish after the id 1 | L |
-| 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more information, without redundant steps , img tags should work| L |
-| 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
-| 5 | As a server admin, images can be hosted on my server. | 1 | 1 | To allow images to present in html | L |
-| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, Public or private | M |
-| 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues,  We can set label to block specific group | L |
-| 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors to communicate each others easily, but we need to design a chat window for this feature   | L |
-| 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | similar to the feature sharing to others, If author can see a post he should be able to send it to someone else that is his friend (they follows him).  | L |
-| 10 | As an author, posts I make can be in simple plain text | 1 | 1 |  To be able to make basic post, this is the basic design feature | L |
+| 1 | As an author I want to make public posts.| 5 | 1 | To help the author post the information, we must build the necessary framework first, divided into smaller user stories. | H |
+| 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit the information by themselves, finish after the id 1 | L |
+| 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more details, without redundant steps, IMG tags should work| L |
+| 4 | As an author, posts I create can be images. | 2 | 1 | Allowed user post other format information  | L |
+| 5 | As a server admin, images can be hosted on my server. | 1 | 1 | To enable images to present in HTML. | L |
+| 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, We can set the flag according to accessibility to block a specific group.| M |
+| 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues, We can set the flag according to accessibility to block a specific group. | L |
+| 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors communicate easily, but we need to design a chat window for this feature.| L |
+| 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | Like the feature is sharing to others, If an author can see a post, he should send it to someone else that is his friend (they follow him).| L |
+| 10 | As an author, posts I make can be in simple plain text | 1 | 1 | To be able to make a sample post, this is the primary design feature.| L |
 | 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Easier for user to follow the common mark down format  | M |
 | 12 | As an author, I want a consistent identity per server | 2 | 2 | Good way to keep security, and help others recognizes it, We can solve it later  | L |
 | 13 | As a server admin, I want to host multiple authors on my server | 1 | 1 | To be able to provide services to multiple authors | L |
@@ -55,7 +55,7 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 3 | 2 | This is a way to implement the authentication of node to node connections | M |
 | 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 3 | 2 | For security concerns unauthenticated resources are disabled to protect authors' privacy  | M |
 | 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 | This mystery post only readable by share URI, and not listed in anywhere | L |
-| 1.1 |As a author i want to a fundamental post page  | 2 | 1 |we need to have feature likes, label public/private/friends only, other features can be added according to later user story | L |
+| 1.1 |As a author i want to a fundamental post page  | 2 | 1 | we need to have feature likes, accessibility public/private/friends only, title, source, origin, content, author, comments, likes, accessibility; Several of them shall not appear when creating a post. | L |
 | 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
 | 15.1 |As a author i want to have a stream page  | 2 | 1 | helper feature design for user story No.15, authors need a stream page to track their activities | L |
 | 23.1 |As a author i want to have a descent friends management feature | 3 | 1 | Be able to help author add/delete friends label to other authors and link to the data base | L |
