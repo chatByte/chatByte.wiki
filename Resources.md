@@ -16,3 +16,6 @@ Youtube for MongoDB on Windows:
 
 Methods to store and share MongoDB database:
 * https://stackoverflow.com/questions/35119959/how-to-share-database-created-by-mongodb
+
+Create a database using MongoDB in Django:
+* https://www.djongomapper.com/
