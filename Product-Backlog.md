@@ -39,7 +39,7 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 2 | 1 | update new post to database | L |
 | 26 | As a server admin, I want to be able add, modify, and remove authors. | 1 | 1 | To be able to add new authors, modify current authors, delete authors | L |
 | 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 1 | 1 | Server admin reserves the right to add new authors and reject any user registration | L |
-| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 1 | 2 | This is to avoid too much loading and help the web run faster  | M |
+| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 1 | This is to avoid too much loading and help the web run faster  | M |
 | 29 | As a server admin, I want a restful interface for most operations | 1 | 1 | A good interface should look nice and restful and most things should be easy to operate to improve user experience  | L |
 | 30 | As an author, other authors cannot modify my public post | 2 | 1 | this is the base for  checking authors' identity, before author take action | L |
 | 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 1 | similar to id 30, only creator author can modify their post among authors  | L |
@@ -49,11 +49,11 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 1 | only if two authors follows each others count as friend | L |
 | 36 | As an author, I want to know if I have friend requests. | 2 | 1 | Author will add friend/follow request, once they agree with it | L |
 | 37 | As an author I should be able to browse the public posts of everyone | 5 | 1 | there should be a channel , that everyone can share post on it| M |
-| 38 | As a server admin, I want to be able to add nodes to share with | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 40 | As a server admin, I can limit nodes connecting to me via authentication. | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 38 | As a server admin, I want to be able to add nodes to share with | 3 | 2 | To allow the server admin to share posts with other resources  | M |
+| 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 3 | 2 | To allow the server admin to stop interaction with other resources whenever there is a need | M |
+| 40 | As a server admin, I can limit nodes connecting to me via authentication. | 5 | 2 | This is to enhance the security issues through authentication to disable interaction with any unidentified resources | M |
+| 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 3 | 2 | This is a way to implement the authentication of node to node connections | M |
+| 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 3 | 2 | For security concerns unauthenticated resources are disabled to protect authors' privacy  | M |
 | 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 | This mystery post only readable by share URI, and not listed in anywhere | L |
 | 1.1 |As a author i want to a fundamental post page  | 2 | 1 |we need to have feature likes, label public/private/friends only, other features can be added according to later user story | L |
 | 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
