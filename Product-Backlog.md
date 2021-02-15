@@ -16,7 +16,7 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit  the information by themselves, finish after the id 1 | L |
 | 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more information, without redundant steps , img tags should work| L |
 | 4 | As an author, posts I create can be images. | 2 | 1 | allowed user post other format information  | L |
-| 5 | As a server admin, images can be hosted on my server. | 5 | 1 | Help rider and driver contact each other | M |
+| 5 | As a server admin, images can be hosted on my server. | 1 | 1 | To allow images to present in html | L |
 | 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, Considering add visible column name in DB, Public or private | M |
 | 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues,  We can set label to block specific group | L |
 | 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors to communicate each others easily, but we need to design a chat window for this feature   | L |
@@ -24,8 +24,8 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 10 | As an author, posts I make can be in simple plain text | 1 | 1 |  To be able to make basic post, this is the basic design feature | L |
 | 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Easier for user to follow the common mark down format  | M |
 | 12 | As an author, I want a consistent identity per server | 2 | 2 | Good way to keep security, and help others recognizes it, We can solve it later  | L |
-| 13 | As a server admin, I want to host multiple authors on my server | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
-| 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
+| 13 | As a server admin, I want to host multiple authors on my server | 1 | 1 | To be able to provide services to multiple authors | L |
+| 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | To allow public images interaction between servers | L |
 | 15 | As an author, I want to pull in my github activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | this is design for user to track their activity to their stream timeline, Also we should be able to track data from git hub | L |
 | 16 | As an author, I want to post posts to my “stream” | 4 | 1 |This is the base feature for author to post their time line in stream page | L |
 | 17 | As an author, I want to delete my own public posts.| 2 | 1 | Author could delete their original post from database  | L |
@@ -37,10 +37,10 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 23 | As an author, I want un-befriend local and remote authors | 4 | 1 | The fundamental feature design for add/delete friend feature, divided into smaller user story listed at the end | H |
 | 24 | As an author, I want to be able to use my web-browser to manage my profile | 5 | 1 | User can edit their profile information once they log into their account, divided into smaller user story listed at the end | H |
 | 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 2 | 1 | update new post to database | L |
-| 26 | As a server admin, I want to be able add, modify, and remove authors. | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 3 | this is the base for user to start the app within his/her account | L |
-| 29 | As a server admin, I want a restful interface for most operations | 2 | 3 | this is the base for user to start the app within his/her account | L |
+| 26 | As a server admin, I want to be able add, modify, and remove authors. | 1 | 1 | To be able to add new authors, modify current authors, delete authors | L |
+| 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 1 | 1 | Server admin reserves the right to add new authors and reject any user registration | L |
+| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 1 | 2 | This is to avoid too much loading and help the web run faster  | M |
+| 29 | As a server admin, I want a restful interface for most operations | 1 | 1 | A good interface should look nice and restful and most things should be easy to operate to improve user experience  | L |
 | 30 | As an author, other authors cannot modify my public post | 2 | 1 | this is the base for  checking authors' identity, before author take action | L |
 | 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 1 | similar to id 30, only creator author can modify their post among authors  | L |
 | 32 | As an author, I want to comment on posts that I can access | 1 | 1 | Author should be able to comment on other post | L |
