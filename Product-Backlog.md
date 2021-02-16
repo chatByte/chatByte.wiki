@@ -37,8 +37,7 @@ Estimated Size: 1-8 (story point)
 | 26 | As a server admin, I want to be able add, modify, and remove authors. | 1 | 1 | To be able to add new authors, modify current authors, delete authors | L |
 | 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 1 | 1 | Server admin reserves the right to add new authors and reject any user registration. | L |
 | 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 1 | This is to avoid too much loading and help the web run faster.  | M |
-| 29 | As a server admin, I want a restful interface for most operations | 1 | 1 | 
-A good interface should look pleasant and restful, and most things should be easy to operate to improve user experience.| L |
+| 29 | As a server admin, I want a restful interface for most operations | 1 | 1 | A good interface should look pleasant and restful, and most things should be easy to operate to improve user experience.| L |
 | 30 | As an author, other authors cannot modify my public post | 2 | 1 | This is the basis for checking the authors' identity before the author takes action.| L |
 | 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 1 | similar to id 30, only creator author can modify their post among authors  | L |
 | 32 | As an author, I want to comment on posts that I can access | 1 | 1 | Author should be able to comment on other post | L |
