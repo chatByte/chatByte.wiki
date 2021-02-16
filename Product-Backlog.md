@@ -66,6 +66,6 @@ Estimated Size: 1-8 (story point)
 
 
 
-Total Story Point:  ??
+Total Story Point:  120
 
-Half-way point: ?? / 2 = ?? -> ?? (story point)
+Half-way point: 120 / 2 = 60 -> 60 (story point)
