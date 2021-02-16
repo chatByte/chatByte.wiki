@@ -4,11 +4,8 @@ Risk Level: L = Low, M = Medium, H = High
 
 ID means the user story sequential number listed in the project part 1, Ex. ID 8 means no 8 user story, 8.1 means the first helper story to implement no.8
 
-Italic means  we can do it in the project part 2.
+Estimated Size: 1-8 (story point)
 
-Estimated Size: 1, 2, 3, 5, 8 (story point)
-
-Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and need to have peer review
 
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
