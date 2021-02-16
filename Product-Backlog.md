@@ -29,16 +29,17 @@ Estimated Size: 1-8 (story point)
 | 18 | As an author, I want to befriend local authors | 2 | 1 |Authors need to add friends with other authors, and they accept the friend request, Follow means friend another author without an accept friend request.| M |
 | 19 | As an author, I want to befriend remote authors. | 2 | 2 | This is the next fundamental interaction with the other group's server.| H |
 | 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 1 | To protect the author's privacy.| M |
-| 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 2 | 1 | Base feature for data base track likes number | M |
-| 22 | As an author, comments on friend posts are private only to me the original author. | 3 | 1 | comment can be only read by original author and the commenter | L |
+| 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 2 | 1 | Base feature for database track likes number. | M |
+| 22 | As an author, comments on friend posts are private only to me the original author. | 3 | 1 | The original author and the commenter can read the comment. | L |
 | 23 | As an author, I want un-befriend local and remote authors | 4 | 1 | The fundamental feature design for add/delete friend feature, divided into smaller user story listed at the end | H |
-| 24 | As an author, I want to be able to use my web-browser to manage my profile | 5 | 1 | User can edit their profile information once they log into their account, divided into smaller user story listed at the end | H |
-| 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 2 | 1 | update new post to database | L |
+| 24 | As an author, I want to be able to use my web-browser to manage my profile | 5 | 1 | User can edit their profile information once they log into their account, divided into shorter user story listed at the end | H |
+| 25 | As an author, I want to be able to use my web-browser to manage/author my posts | 2 | 1 | Update new posts to the database | L |
 | 26 | As a server admin, I want to be able add, modify, and remove authors. | 1 | 1 | To be able to add new authors, modify current authors, delete authors | L |
-| 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 1 | 1 | Server admin reserves the right to add new authors and reject any user registration | L |
-| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 1 | This is to avoid too much loading and help the web run faster  | M |
-| 29 | As a server admin, I want a restful interface for most operations | 1 | 1 | A good interface should look nice and restful and most things should be easy to operate to improve user experience  | L |
-| 30 | As an author, other authors cannot modify my public post | 2 | 1 | this is the base for  checking authors' identity, before author take action | L |
+| 27 | As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server | 1 | 1 | Server admin reserves the right to add new authors and reject any user registration. | L |
+| 28 | As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | 2 | 1 | This is to avoid too much loading and help the web run faster.  | M |
+| 29 | As a server admin, I want a restful interface for most operations | 1 | 1 | 
+A good interface should look pleasant and restful, and most things should be easy to operate to improve user experience.| L |
+| 30 | As an author, other authors cannot modify my public post | 2 | 1 | This is the basis for checking the authors' identity before the author takes action.| L |
 | 31 | As an author, other authors cannot modify my shared to friends post. | 2 | 1 | similar to id 30, only creator author can modify their post among authors  | L |
 | 32 | As an author, I want to comment on posts that I can access | 1 | 1 | Author should be able to comment on other post | L |
 | 33 | As an author, I want to like posts that I can access | 2 | 1 | this is a similar requirement with 1.1 | L |
@@ -66,6 +67,6 @@ Estimated Size: 1-8 (story point)
 
 
 
-Total Story Point: 93
+Total Story Point:  ??
 
-Half-way point: 93 / 2 = 46.5 -> 47 (story point)
+Half-way point: ?? / 2 = ?? -> ?? (story point)
