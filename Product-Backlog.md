@@ -53,13 +53,13 @@ Estimated Size: 1-8 (story point)
 | 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 3 | 2 |For security concerns, unauthenticated resources are disabled to protect authors' privacy.| M |
 | 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 |This mystery post only readable by share URI and not listed anywhere | L |
 | 1.1 |As a author i want to a fundamental post page  | 2 | 1 | we need to have feature likes, accessibility public/private/friends only, title, source, origin, content, author, comments, likes, accessibility; Several of them shall not appear when creating a post. | L |
-| 8.1 |As a author i want to have a chat window, with others | 2 | 1 | helper feature design for user story No.8 | L |
-| 15.1 |As a author i want to have a stream page  | 2 | 1 | helper feature design for user story No.15, authors need a stream page to track their activities | L |
-| 23.1 |As a author i want to have a descent friends management feature | 3 | 1 | Be able to help author add/delete friends label to other authors and link to the data base | L |
-| 24.1 | As an author, I want to be sign up | 1 | 1 | User can sign up  into their account | L |
-| 24.1 | As an author, I want to be log in to the account | 1 | 1 | User can log in  into their account | L |
-| 24.1 | As an author, I want to log out | 1 | 1 | User can log out into their account | L |
-| 24.1 | As an author, I want to be able fill up basic information, while sign up | 1 | 1 | Save users time, and we can link to the profile page to save time | L |
+| 8.1 |As a author i want to have a chat window, with others | 2 | 1 |helper feature design for user story No.8| L |
+| 15.1 |As a author i want to have a stream page  | 2 | 1 | for user story No.15, authors need a stream page to track their activities| L |
+| 23.1 |As a author i want to have a descent friends management feature | 3 | 1 |Be able to help the author add/delete friends' labels to other authors and link to the database. | L |
+| 24.1 | As an author, I want to be sign up | 1 | 1 |Users can sign up for their account.| L |
+| 24.2 | As an author, I want to be log in to the account | 1 | 1 |Users can log in to their account.| L |
+| 24.3 | As an author, I want to log out | 1 | 1 |Users can log out of their account.| L |
+| 24.4 | As an author, I want to be able fill up basic information, while sign up | 1 | 1 |Save users time, and we can link to the profile page to save time.| L |
 
 
 
