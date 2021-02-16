@@ -22,16 +22,16 @@ Finished 1-42 author's info, ?? delete later; Haven't check grammar yet, and nee
 | 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors communicate easily, but we need to design a chat window for this feature.| L |
 | 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | Like the feature is sharing to others, If an author can see a post, he should send it to someone else that is his friend (they follow him).| L |
 | 10 | As an author, posts I make can be in simple plain text | 1 | 1 | To be able to make a sample post, this is the primary design feature.| L |
-| 11 | As an author, posts I make can be in CommonMark | 3 | 1 | Easier for user to follow the common mark down format  | M |
-| 12 | As an author, I want a consistent identity per server | 2 | 2 | Good way to keep security, and help others recognizes it, We can solve it later  | L |
-| 13 | As a server admin, I want to host multiple authors on my server | 1 | 1 | To be able to provide services to multiple authors | L |
-| 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | To allow public images interaction between servers | L |
-| 15 | As an author, I want to pull in my github activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | this is design for user to track their activity to their stream timeline, Also we should be able to track data from git hub | L |
-| 16 | As an author, I want to post posts to my “stream” | 4 | 1 |This is the base feature for author to post their time line in stream page | L |
-| 17 | As an author, I want to delete my own public posts.| 2 | 1 | Author could delete their original post from database  | L |
-| 18 | As an author, I want to befriend local authors | 2 | 1 |  Author need to add friends with other authors, and they accept the friend request, Follow means friend another author without an accept friend request | M |
-| 19 | As an author, I want to befriend remote authors. | 2 | 2 | The next fundamental interaction with other group's server | H |
-| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 1 | To protect author's privacy   | M |
+| 11 | As an author, posts I make can be in Common-Mark | 3 | 1 |More comfortable for the user to follow the common markdown format | M |
+| 12 | As an author, I want a consistent identity per server | 2 | 2 |An excellent way to keep security and help others recognize it; we can solve it later| L |
+| 13 | As a server admin, I want to host multiple authors on my server | 1 | 1 | To be able to provide services to multiple authors.| L |
+| 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | To allow public image interaction between servers. | L |
+| 15 | As an author, I want to pull in my GitHub activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | This is design for user to track their activity to their stream timeline. Also, we should be able to track data from GitHub.| L |
+| 16 | As an author, I want to post posts to my “stream” | 4 | 1 | This is the base feature for the author to post their timeline on the stream page.| L |
+| 17 | As an author, I want to delete my own public posts.| 2 | 1 | The author could delete their original post from the database.| L |
+| 18 | As an author, I want to befriend local authors | 2 | 1 |Authors need to add friends with other authors, and they accept the friend request, Follow means friend another author without an accept friend request.| M |
+| 19 | As an author, I want to befriend remote authors. | 2 | 2 | This is the next fundamental interaction with the other group's server.| H |
+| 20 | As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public] | 5 | 1 | To protect the author's privacy.| M |
 | 21 | As an author, when someone sends me a friends only-post I want to see the likes. | 2 | 1 | Base feature for data base track likes number | M |
 | 22 | As an author, comments on friend posts are private only to me the original author. | 3 | 1 | comment can be only read by original author and the commenter | L |
 | 23 | As an author, I want un-befriend local and remote authors | 4 | 1 | The fundamental feature design for add/delete friend feature, divided into smaller user story listed at the end | H |
