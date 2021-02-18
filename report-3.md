@@ -1,5 +1,5 @@
-##Next Meet:
-	ED time 0220 / 0221 + Siyuan Infom others in 0219
+## Next Meet:
+ED time 0220 / 0221 + Siyuan Infom others in 0219
 https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org
 17th Feb 2021
 ## Last week summary/ last week finished work:
