@@ -19,3 +19,6 @@ Methods to store and share MongoDB database:
 
 Create a database using MongoDB in Django:
 * https://www.djongomapper.com/
+
+React on stream
+* https://codeburst.io/how-to-create-a-navigation-bar-and-sidebar-using-react-348243ccd93
