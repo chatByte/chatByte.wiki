@@ -22,3 +22,6 @@ Create a database using MongoDB in Django:
 
 React on stream
 * https://codeburst.io/how-to-create-a-navigation-bar-and-sidebar-using-react-348243ccd93
+
+Write Custom Model in django
+* https://docs.djangoproject.com/en/3.1/howto/custom-model-fields/
