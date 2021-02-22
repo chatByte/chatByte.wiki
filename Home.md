@@ -14,7 +14,7 @@ Welcome to the chatByte wiki!
 * [Report 1](https://github.com/chatByte/chatByte/wiki/report-1)
 * [Report 2](https://github.com/chatByte/chatByte/wiki/report-2)
 * [Report 3](https://github.com/chatByte/chatByte/wiki/report-3)
-* [Report 3](https://github.com/chatByte/chatByte/wiki/report-4)
+* [Report 4](https://github.com/chatByte/chatByte/wiki/report-4)
 
 ## Documentations
 * [Resources](https://github.com/chatByte/chatByte/wiki/Resources)
