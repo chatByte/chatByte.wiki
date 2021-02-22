@@ -25,3 +25,6 @@ React on stream
 
 Write Custom Model in django
 * https://docs.djangoproject.com/en/3.1/howto/custom-model-fields/
+
+Database queries tutorial
+* https://docs.djangoproject.com/en/3.1/topics/db/queries/
