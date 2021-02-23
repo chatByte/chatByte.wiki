@@ -2,8 +2,8 @@
  0222 Lab time	
 
 # Zoe question:
-    Local server?
-    Friends and follower/ following?
+    Local server? Django(Heurko, to live online )
+    Friends and follower/ following? 
     Halfway point specify 
 # Meet recording:
 	Run server, then mysite understand pages, 
