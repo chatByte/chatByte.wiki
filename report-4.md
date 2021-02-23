@@ -2,9 +2,10 @@
  0222 Lab time	
 
 # Zoe question:
-    Local server? Django(Heurko, to live online )
+    Local server? Django(Heurko/Flask, to live online )
     Friends and follower/ following? Same functionality ?
-    Halfway point specify 
+    Halfway point specify , Half-way point: 120 / 2 = 60 -> 60 (story point)
+
 # Meet recording:
 	Run server, then mysite understand pages, 
 	Server according request to do response
