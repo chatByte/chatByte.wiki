@@ -3,7 +3,7 @@
 
 # Zoe question:
     Local server? Django(Heurko, to live online )
-    Friends and follower/ following? 
+    Friends and follower/ following? Same functionality ?
     Halfway point specify 
 # Meet recording:
 	Run server, then mysite understand pages, 
