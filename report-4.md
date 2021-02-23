@@ -2,8 +2,9 @@
  0222 Lab time	
 
 # Zoe question:
-Local server? /n
-Friends and follower/ following?
+    Local server?
+    Friends and follower/ following?
+    Halfway point specify 
 # Meet recording:
 	Run server, then mysite understand pages, 
 	Server according request to do response
