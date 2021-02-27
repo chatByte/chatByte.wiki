@@ -19,7 +19,7 @@ Estimated Size: 1-8 (story point)
 | 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors communicate easily, but we need to design a chat window for this feature.| L |
 | 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | Like the feature is sharing to others, If an author can see a post, he should send it to someone else that is his friend (they follow him).| L |
 | 10 | As an author, posts I make can be in simple plain text | 1 | 1 | To be able to make a sample post, this is the primary design feature.| L |
-| 11 | As an author, posts I make can be in Common-Mark | 3 | 1 |More comfortable for the user to follow the common markdown format | M |
+| 11 | As an author, posts I make can be in Common-Mark | 3 | 2 |More comfortable for the user to follow the common markdown format | M |
 | 12 | As an author, I want a consistent identity per server | 2 | 2 |An excellent way to keep security and help others recognize it; we can solve it later| L |
 | 13 | As a server admin, I want to host multiple authors on my server | 1 | 1 | To be able to provide services to multiple authors.| L |
 | 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | To allow public image interaction between servers. | L |
