@@ -2,7 +2,7 @@ Priority:    1 = must do,    2 = should do,    3 = could do
 
 Risk Level: L = Low, M = Medium, H = High
 
-ID means the user story sequential number listed in the project part 1, Ex. ID 8 means no 8 user story, 8.1 means the first helper story to implement no.8
+ID means the user story sequential number listed in the project part 1, Ex. ID 8 means no. 8 user story, 8.1 means the first helper story to implement no.8
 
 Estimated Size: 1-8 (story point)
 
@@ -53,7 +53,7 @@ Estimated Size: 1-8 (story point)
 | 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 3 | 2 |For security concerns, unauthenticated resources are disabled to protect authors' privacy.| M |
 | 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 |This mystery post only readable by share URI and not listed anywhere | L |
 | 1.1 |As a author i want to have a template when creating a post  | 2 | 1 | we need to have feature likes, accessibility public/private/friends only, title, source, origin, content, author, comments, likes, accessibility; Several of them shall not appear when creating a post. | L |
-| 8.1 |As a author i want to have a chat window, with others | 2 | 1 |helper feature design for user story No.8| L |
+| 8.1 |As a author i want to have a chat window, with others (optional) | 2 | 3 |helper feature design for user story No.8| L |
 | 15.1 |As a author i want to have a stream page  | 2 | 1 | for user story No.15, authors need a stream page to track their activities| L |
 | 23.1 |As a author i want to have a descent friends management feature | 3 | 1 |Be able to help the author add/delete friends' labels to other authors and link to the database. | L |
 | 24.1 | As an author, I want to be sign up | 1 | 1 |Users can sign up for their account.| L |
