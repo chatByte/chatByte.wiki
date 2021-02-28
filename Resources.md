@@ -11,6 +11,9 @@ Sqlite;
 Download MongoDB on Mac OS:
 * https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
 
+Download MongoDB on Linux:
+https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+
 Youtube for MongoDB on Windows:
 * https://www.youtube.com/watch?v=pWbMrx5rVBE
 
