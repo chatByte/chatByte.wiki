@@ -31,3 +31,6 @@ Write Custom Model in django
 
 Database queries tutorial
 * https://docs.djangoproject.com/en/3.1/topics/db/queries/
+
+Django test case implementation
+* https://docs.djangoproject.com/en/3.1/topics/testing/overview/
