@@ -3,6 +3,7 @@ Priority:    1 = must do,    2 = should do,    3 = could do
 Risk Level: L = Low, M = Medium, H = High
 
 ID means the user story sequential number listed in the project part 1, Ex. ID 8 means no. 8 user story, 8.1 means the first helper story to implement no.8
+At the meantime, any issue with ID 0, listed in the projects, means special issue just appear
 
 Estimated Size: 1-8 (story point)
 
