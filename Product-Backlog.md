@@ -13,7 +13,7 @@ Estimated Size: 1-8 (story point)
 | 1 | As an author I want to make public posts.| 5 | 1 | To help the author post the information, we must build the necessary framework first, divided into smaller user stories. | H |
 | 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit the information by themselves, finish after the id 1 | L |
 | 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more details, without redundant steps, IMG tags should work| L |
-| 4 | As an author, posts I create can be images. | 2 | 1 | Allowed user post other format information  | L |
+| 4 | As an author, posts I create can be images. | 8 | 1 | Allowed user post other format information  | L |
 | 5 | As a server admin, images can be hosted on my server. | 1 | 1 | To enable images to present in HTML. | L |
 | 6 | As an author, posts I create can be private to another author | 3 | 1 | Design for the privacy issues, We can set the flag according to accessibility to block a specific group.| M |
 | 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues, We can set the flag according to accessibility to block a specific group. | L |
@@ -22,7 +22,7 @@ Estimated Size: 1-8 (story point)
 | 10 | As an author, posts I make can be in simple plain text | 1 | 1 | To be able to make a sample post, this is the primary design feature.| L |
 | 11 | As an author, posts I make can be in Common-Mark | 3 | 2 |More comfortable for the user to follow the common markdown format | M |
 | 12 | As an author, I want a consistent identity per server | 2 | 2 |An excellent way to keep security and help others recognize it; we can solve it later| L |
-| 13 | As a server admin, I want to host multiple authors on my server | 1 | 1 | To be able to provide services to multiple authors.| L |
+| 13 | As a server admin, I want to host multiple authors on my server | 7 | 1 | To be able to provide services to multiple authors.| L |
 | 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | To allow public image interaction between servers. | L |
 | 15 | As an author, I want to pull in my GitHub activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | This is design for user to track their activity to their stream timeline. Also, we should be able to track data from GitHub.| L |
 | 16 | As an author, I want to post posts to my “stream” | 4 | 1 | This is the base feature for the author to post their timeline on the stream page.| L |
@@ -46,10 +46,10 @@ Estimated Size: 1-8 (story point)
 | 34 | As an author, my server will know about my friends | 2 | 1 | The fundamental requirement for authors set visibility and chat.| L |
 | 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 1 | If two authors follow each other, count as friends, once they accept the friend request, auto-follow each other. PS: I don't want fake friends who don't care about me. | L |
 | 36 | As an author, I want to know if I have friend requests. | 2 | 1 | Author will add friend/follow request, once they agree with it | L |
-| 37 | As an author I should be able to browse the public posts of everyone | 5 | 1 | There should be a channel that everyone can share the post on it.| M |
-| 38 | As a server admin, I want to be able to add nodes to share with | 3 | 2 |To allow the server admin to stop interaction with other resources whenever there is a need.| M |
-| 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 3 | 2 | To allow the server admin to stop interaction with other resources whenever there is a need | M |
-| 40 | As a server admin, I can limit nodes connecting to me via authentication. | 5 | 2 |This is to enhance the security issues through authentication to disable interaction with any unidentified resources.| M |
+| 37 | As an author I should be able to browse the public posts of everyone | 1 | 1 | There should be a channel that everyone can share the post on it.| M |
+| 38 | As a server admin, I want to be able to add nodes to share with | 1 | 2 |To allow the server admin to stop interaction with other resources whenever there is a need.| M |
+| 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 1 | 2 | To allow the server admin to stop interaction with other resources whenever there is a need | M |
+| 40 | As a server admin, I can limit nodes connecting to me via authentication. | 1 | 2 |This is to enhance the security issues through authentication to disable interaction with any unidentified resources.| M |
 | 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 3 | 2 |This is a way to implement the authentication of the node to node connections.| M |
 | 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 3 | 2 |For security concerns, unauthenticated resources are disabled to protect authors' privacy.| M |
 | 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 |This mystery post only readable by share URI and not listed anywhere | L |
