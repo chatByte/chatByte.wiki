@@ -37,3 +37,6 @@ Django test case implementation
 
 How to upload image in Django
 * https://www.geeksforgeeks.org/python-uploading-images-in-django/
+
+Disable running command collectstatic when deploying to Heroku:
+* https://devcenter.heroku.com/articles/django-assets
