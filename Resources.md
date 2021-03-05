@@ -34,3 +34,6 @@ Database queries tutorial
 
 Django test case implementation
 * https://docs.djangoproject.com/en/3.1/topics/testing/overview/
+
+How to upload image in Django
+* https://www.geeksforgeeks.org/python-uploading-images-in-django/
