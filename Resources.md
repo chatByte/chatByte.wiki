@@ -40,3 +40,6 @@ How to upload image in Django
 
 Disable running command collectstatic when deploying to Heroku:
 * https://devcenter.heroku.com/articles/django-assets
+
+Django template filter:
+* https://docs.djangoproject.com/en/2.0/howto/custom-template-tags/#code-layout
