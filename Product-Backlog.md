@@ -11,7 +11,7 @@ Estimated Size: 1-8 (story point)
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
 | 1 | As an author I want to make public posts.| 5 | 1 | To help the author post the information, we must build the necessary framework first, divided into smaller user stories. | H |
-| 2 | As an author I want to edit public posts. | 1 | 1 | To help the author to edit the information by themselves, finish after the id 1 | L |
+| 2 | As an author I want to edit public posts. | 5 | 1 | To help the author to edit the information by themselves, finish after the id 1 | L |
 | 3 | As an author, posts I create can link to images.| 1 | 1 | help author to add more details, without redundant steps, IMG tags should work| L |
 | 4 | As an author, posts I create can be images. | 8 | 1 | Allowed user post other format information  | L |
 | 5 | As a server admin, images can be hosted on my server. | 1 | 1 | To enable images to present in HTML. | L |
@@ -19,7 +19,7 @@ Estimated Size: 1-8 (story point)
 | 7 | As an author, posts I create can be private to my friends | 3 | 1 | Design for the privacy issues, We can set the flag according to accessibility to block a specific group. | L |
 | 8 | As an author, I can share other author’s public posts | 4 | 1 | Help authors communicate easily, but we need to design a chat window for this feature.| L |
 | 9 | As an author, I can re-share other author’s friend posts to my friends | 1 | 1 | Like the feature is sharing to others, If an author can see a post, he should send it to someone else that is his friend (they follow him).| L |
-| 10 | As an author, posts I make can be in simple plain text | 1 | 1 | To be able to make a sample post, this is the primary design feature.| L |
+| 10 | As an author, posts I make can be in simple plain text | 5 | 1 | To be able to make a sample post, this is the primary design feature.| L |
 | 11 | As an author, posts I make can be in Common-Mark | 3 | 2 |More comfortable for the user to follow the common markdown format | M |
 | 12 | As an author, I want a consistent identity per server | 2 | 2 |An excellent way to keep security and help others recognize it; we can solve it later| L |
 | 13 | As a server admin, I want to host multiple authors on my server | 7 | 1 | To be able to provide services to multiple authors.| L |
@@ -45,18 +45,18 @@ Estimated Size: 1-8 (story point)
 | 33 | As an author, I want to like posts that I can access | 2 | 1 | This is a similar requirement with 1.1 | L |
 | 34 | As an author, my server will know about my friends | 2 | 1 | The fundamental requirement for authors set visibility and chat.| L |
 | 35 | As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | 2 | 1 | If two authors follow each other, count as friends, once they accept the friend request, auto-follow each other. PS: I don't want fake friends who don't care about me. | L |
-| 36 | As an author, I want to know if I have friend requests. | 2 | 1 | Author will add friend/follow request, once they agree with it | L |
+| 36 | As an author, I want to know if I have friend requests. | 1 | 1 | Author will add friend/follow request, once they agree with it | L |
 | 37 | As an author I should be able to browse the public posts of everyone | 1 | 1 | There should be a channel that everyone can share the post on it.| M |
 | 38 | As a server admin, I want to be able to add nodes to share with | 1 | 2 |To allow the server admin to stop interaction with other resources whenever there is a need.| M |
 | 39 | As a server admin, I want to be able to remove nodes and stop sharing with them. | 1 | 2 | To allow the server admin to stop interaction with other resources whenever there is a need | M |
 | 40 | As a server admin, I can limit nodes connecting to me via authentication. | 1 | 2 |This is to enhance the security issues through authentication to disable interaction with any unidentified resources.| M |
-| 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 3 | 2 |This is a way to implement the authentication of the node to node connections.| M |
-| 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 3 | 2 |For security concerns, unauthenticated resources are disabled to protect authors' privacy.| M |
-| 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 2 | 1 |This mystery post only readable by share URI and not listed anywhere | L |
+| 41 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth  | 1 | 2 |This is a way to implement the authentication of the node to node connections.| M |
+| 42 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated!| 1 | 2 |For security concerns, unauthenticated resources are disabled to protect authors' privacy.| M |
+| 43 |As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)| 1 | 1 |This mystery post only readable by share URI and not listed anywhere | L |
 | 1.1 |As a author i want to have a template when creating a post  | 2 | 1 | we need to have feature likes, accessibility public/private/friends only, title, source, origin, content, author, comments, likes, accessibility; Several of them shall not appear when creating a post. | L |
 | 8.1 |As a author i want to have a chat window, with others (optional) | 2 | 3 |helper feature design for user story No.8| L |
-| 15.1 |As a author i want to have a stream page  | 2 | 1 | for user story No.15, authors need a stream page to track their activities| L |
-| 23.1 |As a author i want to have a descent friends management feature | 3 | 1 |Be able to help the author add/delete friends' labels to other authors and link to the database. | L |
+| 15.1 |As a author i want to have a stream page  | 1 | 1 | for user story No.15, authors need a stream page to track their activities| L |
+| 23.1 |As a author i want to have a descent friends management feature | 1 | 1 |Be able to help the author add/delete friends' labels to other authors and link to the database. | L |
 | 24.1 | As an author, I want to be sign up | 1 | 1 |Users can sign up for their account.| L |
 | 24.2 | As an author, I want to be log in to the account | 1 | 1 |Users can log in to their account.| L |
 | 24.3 | As an author, I want to log out | 1 | 1 |Users can log out of their account.| L |
