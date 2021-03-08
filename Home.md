@@ -7,7 +7,7 @@ Welcome to the chatByte wiki!
   
 ## project
 * [Product Backlog](https://github.com/chatByte/chatByte/wiki/Product-Backlog)
-* [User Interface Mockups](https://github.com/chatByte/chatByte/blob/main/doc/mockUp/Blank_diagram_v0.pdf)
+* [User Interface Mockups](https://github.com/chatByte/chatByte/blob/main/doc/Blank_diagram_v0.pdf)
 * [UML Class Diagram](https://github.com/chatByte/chatByte/wiki/UML-Class-Diagram)
 
 ## Meeting reports
