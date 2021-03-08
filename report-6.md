@@ -3,7 +3,7 @@
 - so far so good
 
 ## Must do before demo:
-- run on Heroku - Jeremy Yao
+- run on Heroku
 - no 404 links
 - able to create/post, edit, and delete posts
 - post content format can be text, image
@@ -11,3 +11,21 @@
 
 ## Optional:
 - post content format can be a markdown
+
+## Work distribution:
+
+### Jeremy
+* Create an instance on Heroku
+* Implement image support in the database
+
+### Youwei & Siyuan
+* Fixed UI linking
+* Added dynamic components (user-friendly feature)
+
+### Ruohan
+* added edit post feature
+* display an image while creating a post
+
+### Yuxin
+* finished database testing
+* API modification
