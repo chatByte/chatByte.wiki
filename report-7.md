@@ -3,7 +3,7 @@
 
 ## Must do before 👍 
 - Read millstones for part2
-**Connect with other GROUPS 20th**
+#Connect with other GROUPS 20th
 **Before March 22:**
 * The public feed/post:
 > Markdown
