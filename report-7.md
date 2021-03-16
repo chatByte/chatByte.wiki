@@ -1,7 +1,7 @@
 ## Next meeting time  :
 - March 19
 
-## Must do before 👍 
+## Must do before next meeting 👍 
 Read millstones for part2 
 ## Connect with other GROUPS 20th 👍
 ## Before March 22:👍
