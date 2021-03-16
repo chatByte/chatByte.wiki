@@ -7,13 +7,13 @@
 - Before March 22:
 * The public feed/post:
 > Markdown
-* Edit buggggy
-* Public private
+> Edit buggggy
+> Public private
 * Friend people & follow others
 * RESTFUL
-* Pre_demo March 30th -31th
-* Before April 1st:
-
+-Pre_demo March 30th -31th
+- Before April 1st:
+Done
 ## Optional:
 
 
