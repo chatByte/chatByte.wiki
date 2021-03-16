@@ -1,34 +1,39 @@
-## Meet with Zoe for pre-demo:
-- Mar 04
-- so far so good
+## Next meeting time  :
+- March 19
 
-## Must do before demo:
-- run on Heroku
-- no 404 links
-- able to create/post, edit, and delete posts
-- post content format can be text, image
-- UI & database test setup
+## Must do before 👍 
+- Read millstones for part2
+* Connect with other GROUPS 20th
+* Before March 22:
+* The public feed/post:
+* Markdown
+* Edit buggggy
+* Public private
+* Friend people & follow others
+* RESTFUL
+* Pre_demo March 30th -31th
+* Before April 1st:
 
 ## Optional:
-- post content format can be a markdown
+
 
 ## Work distribution:
 
 ### Jeremy
-* Create an instance on Heroku
-* Implement image support in the database
+* Be ready
 
 ### Youwei & Siyuan
-* Fixed UI linking
-* Added dynamic components (user-friendly feature)
+* Be ready
 
 ### Ruohan
-* added edit post feature
-* display an image while creating a post
+* Be ready
 
 ### Yuxin
-* finished database testing
-* API modification
+* Be ready
+
+
+
+
 
 ## Next Task
-- Demo preparation
+- ready
