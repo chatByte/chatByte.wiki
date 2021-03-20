@@ -15,16 +15,21 @@
 ## Work distribution:
 
 ### Jeremy
-* 
+* Authentication (token)
+* logout 
 
-### Youwei 
-* 
-### & Siyuan
-* 
+### Youwei &Siyuan
+* RESTFUL (URI, HTTP methods, eg. /chat/user/<id>/friend) 
+* curl situation
+
 ### Ruohan
-* 
+* Friend people & follow others(HTML)
+1. friend list?
+2. outbox friend request notification
+
 
 ### Yuxin
+* Friend people & follow others(Communication )
 
 ## Next Task
 - Connect with other group
