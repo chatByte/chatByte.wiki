@@ -18,7 +18,7 @@
 * Authentication (token)
 * logout 
 
-### Youwei &Siyuan
+### Youwei & Siyuan
 * RESTFUL (URI, HTTP methods, eg. /chat/user/<id>/friend) 
 * curl situation
 
