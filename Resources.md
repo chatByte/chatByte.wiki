@@ -56,3 +56,6 @@ Django send mail:
 
 Django template file structure example:
 * https://github.com/mdn/django-locallibrary-tutorial/tree/master/catalog/templates
+
+Django signup page tutorial:
+* https://learndjango.com/tutorials/django-signup-tutorial
