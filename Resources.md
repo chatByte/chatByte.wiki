@@ -43,3 +43,16 @@ Disable running command collectstatic when deploying to Heroku:
 
 Django template filter:
 * https://docs.djangoproject.com/en/2.0/howto/custom-template-tags/#code-layout
+
+Django user profile setup:
+* https://simpleisbetterthancomplex.com/tutorial/2016/11/23/how-to-add-user-profile-to-django-admin.html
+* https://simpleisbetterthancomplex.com/tutorial/2016/07/22/how-to-extend-django-user-model.html#onetoone
+
+Django authentication:
+* https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Authentication
+
+Django send mail:
+* https://docs.djangoproject.com/en/3.1/topics/email/
+
+Django template file structure example:
+https://github.com/mdn/django-locallibrary-tutorial/tree/master/catalog/templates
