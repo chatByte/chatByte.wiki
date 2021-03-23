@@ -59,3 +59,6 @@ Django template file structure example:
 
 Django signup page tutorial:
 * https://learndjango.com/tutorials/django-signup-tutorial
+
+Django class based views:
+* https://docs.djangoproject.com/en/3.1/topics/class-based-views/generic-editing/
