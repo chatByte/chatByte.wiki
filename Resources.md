@@ -55,4 +55,4 @@ Django send mail:
 * https://docs.djangoproject.com/en/3.1/topics/email/
 
 Django template file structure example:
-https://github.com/mdn/django-locallibrary-tutorial/tree/master/catalog/templates
+* https://github.com/mdn/django-locallibrary-tutorial/tree/master/catalog/templates
