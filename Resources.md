@@ -62,3 +62,6 @@ Django signup page tutorial:
 
 Django class based views:
 * https://docs.djangoproject.com/en/3.1/topics/class-based-views/generic-editing/
+
+Django User and Authentication:
+* https://docs.djangoproject.com/en/3.1/topics/auth/default/
