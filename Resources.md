@@ -68,3 +68,6 @@ Django User and Authentication:
 
 Django API permission and authentication guide
 * https://www.django-rest-framework.org/api-guide/permissions/
+
+Nested serialization
+* https://medium.com/django-rest-framework/dealing-with-unique-constraints-in-nested-serializers-dade33b831d9
