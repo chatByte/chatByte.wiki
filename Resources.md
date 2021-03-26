@@ -65,3 +65,6 @@ Django class based views:
 
 Django User and Authentication:
 * https://docs.djangoproject.com/en/3.1/topics/auth/default/
+
+Django API permission and authentication guide
+* https://www.django-rest-framework.org/api-guide/permissions/
