@@ -217,9 +217,4 @@
 │       └── signup.html
 ├── tests.py
 └── venv
-    ├── bin [28 entries exceeds filelimit, not opening dir]
-    ├── lib
-    │   └── python3.9
-    │       └── site-packages [63 entries exceeds filelimit, not opening dir]
-    └── pyvenv.cfg
 ```
