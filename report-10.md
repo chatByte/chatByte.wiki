@@ -52,7 +52,11 @@ Done
 
 
 ### Siyuan
-* Markdown debug
+* Foreign Public channel page posts  
+* Check user story (Tomorrow before 3:30)
+* Comment
+* Friend request accept check in Front end
+* Markdown
 * Show likes feature 
 * Hyper reference between pages (5-6 min)
 
