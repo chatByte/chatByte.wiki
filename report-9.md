@@ -5,9 +5,13 @@
 
 ### Front end
 * Show comment feature in 
-1. Edit, Delete
+1. submit
+2. Edit, Delete
+
 * Show likes feature 
 1. Numbers of people liked this post
+2. submit likes
+3. cancel likes
 * markdown
 * Posts pagination
 * Hyper reference between pages
@@ -36,13 +40,15 @@
 1. My posts
 2. My stream
 
-* Show comment features 
+
 
 * Hyper reference between pages
 
-The rest of it pass to Siyuan
 
 ### Siyuan
+* Show comment features 
+1. submit
+2. Edit, Delete
 
 
 
