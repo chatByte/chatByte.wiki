@@ -38,15 +38,15 @@
 
 
 ### Youwei 
-
+* Foreign Public channel page posts  
+* Check user story (Tomorrow before 3:30)
+* Comment
+* Friend request accept check in Front end
 * Markdown
 
+Done
 * Posts pagination
-1. My posts (10 -20 min)
-* Foreign Public channel page posts  
-* Friend request accept check in Front end
-* Check user story (Tomorrow before 3:30)
-
+1. My posts (10 -20 min) 
 
 
 
