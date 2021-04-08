@@ -25,13 +25,7 @@
 
 
 
-## Before 0408 11:30 am:
-1.
-
-
-
-- 
-
+## Before 0408 11:30 am.
 ## Work distribution:
 
 ### Jeremy
