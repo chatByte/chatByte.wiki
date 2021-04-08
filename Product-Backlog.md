@@ -24,7 +24,7 @@ Estimated Size: 1-8 (story point)
 | 12 | As an author, I want a consistent identity per server | 2 | 2 |An excellent way to keep security and help others recognize it; we can solve it later| L |
 | 13 | As a server admin, I want to host multiple authors on my server | 7 | 1 | To be able to provide services to multiple authors.| L |
 | 14 | As a server admin, I want to share public images with users on other servers. | 3 | 2 | To allow public image interaction between servers. | L |
-| 15 | As an author, I want to pull in my GitHub activity to my “stream”, divided into smaller user story listed at the end | 3 | 1 | This is design for user to track their activity to their stream timeline. Also, we should be able to track data from GitHub.| L |
+| 15 | As an author, I want to pull in my GitHub activity to my “stream”| 3 | 1 | This is design for user to track their activity to their stream timeline. Also, we should be able to track data from GitHub.| L |
 | 16 | As an author, I want to post posts to my “stream” | 4 | 1 | This is the base feature for the author to post their timeline on the stream page.| L |
 | 17 | As an author, I want to delete my own public posts.| 2 | 1 | The author could delete their original post from the database.| L |
 | 18 | As an author, I want to befriend local authors | 2 | 1 |Authors need to add friends with other authors, and they accept the friend request, Follow means friend another author without an accept friend request.| M |
