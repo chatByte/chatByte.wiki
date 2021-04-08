@@ -2,7 +2,7 @@
 * scrum meeting everyday, until finished on Sunday
 
 ## process queue:
-</br>
+
 * Show comment feature in 
 1. Edit, Delete
 * Show likes feature 
@@ -11,7 +11,7 @@
 * Post pagination
 * Hyper reference between pages
 * GitHub activity
-</br>
+
 * Deep connection with group 14th
 1. Friend request
 2. Post all info
