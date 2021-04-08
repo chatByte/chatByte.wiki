@@ -1,19 +1,20 @@
 ## suggestion:
-* scrum meeting everyday, until finished on Sunday
+* Group 14th meet at 3:30 , 0409
 
 ## process queue:
 
 ### Front end
 * Show comment feature in 
-1. submit
-2. Edit, Delete
+1. submit (Post Origin)
+2. Delete (Post Origin)
 
 * Show likes feature 
 1. Numbers of people liked this post
-2. submit likes
-3. cancel likes
+2. submit likes (Post Origin)
+3. cancel likes (Post Origin)
+
 * markdown
-* Posts pagination
+* Posts pagination(50 percent)
 * Hyper reference between pages
 * GitHub activity
 * Retweet
@@ -23,9 +24,8 @@
 2. Post all info
 
 ### Backend
-1. likes Debug
-2. deploy heurko
-3. Friend request Inbox
+1. deploy Heroku, tiny issue
+
 
 
 
@@ -33,31 +33,41 @@
 ## Work distribution:
 
 ### Jeremy
-* Friend request Inbox
+* Show comment HTML page 
+* Friend request accept check in Front end
+
 
 ### Youwei 
+
+* Markdown
+
 * Posts pagination
-1. My posts
-2. My stream
+1. My posts (10 -20 min)
+* Foreign Public channel page posts  
+* Friend request accept check in Front end
+* Check user story (Tomorrow before 3:30)
 
 
 
-* Hyper reference between pages
 
 
 ### Siyuan
-* Show comment features 
-1. submit
-2. Edit, Delete
+* Markdown debug
+* Show likes feature 
+* Hyper reference between pages (5-6 min)
 
 
 
 ### Ruohan 
 * Markdown
+* Friend request accept check in Front end
+
 ### Yuxin
-* Likes API
+* Testing Liked API
+* Github activity
 
 
 ## Next Task
 - Checking point with TA - Deep Connect with group 14th ?
-- 
+- Deep Connection with Group 14th
+- Continue on Front End
