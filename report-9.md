@@ -1,5 +1,12 @@
 ## suggestion:
 * scrum meeting everyday, until finished on Sunday
+
+## process queue:
+* Show comment feature in 
+1. Edit, Delete
+
+
+
 ## Before 0408:
 * 
 1.
@@ -7,7 +14,7 @@
 
 
 
-## Optional:
+
 - 
 
 ## Work distribution:
