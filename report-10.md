@@ -7,12 +7,10 @@
 * Show comment feature in 
 1. submit (Post Origin)
 2. Delete (Post Origin)
-
 * Show likes feature 
 1. Numbers of people liked this post
 2. submit likes (Post Origin)
 3. cancel likes (Post Origin)
-
 * markdown
 * Posts pagination(50 percent)
 * Hyper reference between pages
@@ -33,16 +31,15 @@
 ## Work distribution:
 
 ### Jeremy
-* Show comment HTML page 
-* Friend request accept check in Front end
+* Markdown
+
 
 
 ### Youwei 
-* Foreign Public channel page posts  
 * Check user story (Tomorrow before 3:30)
-* Comment
-* Friend request accept check in Front end
-* Markdown
+* Show likes feature 
+
+
 
 Done
 * Posts pagination
@@ -53,13 +50,8 @@ Done
 
 ### Siyuan
 * Foreign Public channel page posts  
-* Check user story (Tomorrow before 3:30)
 * Comment
 * Friend request accept check in Front end
-* Markdown
-* Show likes feature 
-* Hyper reference between pages (5-6 min)
-
 
 
 ### Ruohan 
