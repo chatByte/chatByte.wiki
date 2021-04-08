@@ -2,7 +2,7 @@
 * scrum meeting everyday, until finished on Sunday
 
 ## process queue:
-
+# Front end
 * Show comment feature in 
 1. Edit, Delete
 * Show likes feature 
@@ -12,10 +12,10 @@
 * Hyper reference between pages
 * GitHub activity
 
-* Deep connection with group 14th
+# Deep connection with group 14th
 1. Friend request
 2. Post all info
-* Backend
+# Backend
 1. likes Debug
 2. deploy heurko
 3. Friend request
