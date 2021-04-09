@@ -37,14 +37,17 @@
 
 ### Youwei 
 * Check user story (Tomorrow before 3:30)
-* Show likes feature 
+
 
 
 
 Done
 * Posts pagination
 1. My posts (10 -20 min) 
-
+* Show likes feature 
+1. like comment
+2. like post
+* Comment
 
 
 
