@@ -74,3 +74,6 @@ Nested serialization
 
 Custom pagination
 * https://programtalk.com/python-examples/rest_framework.pagination.PageNumberPagination/
+
+Markdown filter
+* https://learndjango.com/tutorials/django-markdown-tutorial
