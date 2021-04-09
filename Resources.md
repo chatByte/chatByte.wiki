@@ -77,3 +77,6 @@ Custom pagination
 
 Markdown filter
 * https://learndjango.com/tutorials/django-markdown-tutorial
+
+Add action to admin page
+* https://stackoverflow.com/questions/65886074/how-can-i-add-an-action-to-the-django-user-admin-page
