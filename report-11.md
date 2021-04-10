@@ -27,7 +27,7 @@
 * Done
    * (edit post) 
 * reshare post (handle source and origin) 
-    * (create a post: origin & source is the original post id, reshare a post: source change to current author)
+   * (create a post: origin & source is the original post id, reshare a post: source change to current author)
 
 
 ### Siyuan
