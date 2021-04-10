@@ -36,7 +36,7 @@
 
    * my posts comment duplicate in remote
    * like summary change it to some one like it: front end (View.py)
-* Edit post category should not be list (Views.py)
+* Edit post category should be list (Views.py)
 * origin should be post ID
 
 
