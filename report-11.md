@@ -24,10 +24,11 @@
 * HeroKu connection with ourself
 
 ### Youwei 
-* edit post
+* Done
+   * (edit post) 
 * reshare post (handle source and origin) 
     * (create a post: origin & source is the original post id, reshare a post: source change to current author)
-* Build Slide template
+
 
 ### Siyuan
 * reshare post (handle source and origin)
