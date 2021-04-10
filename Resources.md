@@ -71,6 +71,7 @@ Django API permission and authentication guide
 
 Nested serialization
 * https://medium.com/django-rest-framework/dealing-with-unique-constraints-in-nested-serializers-dade33b831d9
+* https://django.cowhite.com/blog/create-and-update-django-rest-framework-nested-serializers/
 
 Custom pagination
 * https://programtalk.com/python-examples/rest_framework.pagination.PageNumberPagination/
