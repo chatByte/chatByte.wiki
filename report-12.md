@@ -30,8 +30,10 @@
 ### Youwei 
 * done
   * (Like comment backend)
+  * (Like comment server)
+  * (Like comment frontend)
 * Like comment
-    * (Like comment server)
+
 
 * my posts comment duplicate in remote
 * Edit post category should not be list (Views.py)
@@ -47,8 +49,6 @@
 
 
 ### Ruohan 
-* Like comment
-   * (Like comment frontend)
 * Edit post dropdown cannot show properly
 * unlisted full URL can be direct to a specific page (HTML)
 
