@@ -22,6 +22,8 @@
 
 * see likes for foreign posts
 * HeroKu connection with ourself
+* posts' source & origin handling
+
 
 ### Youwei 
 * unlisted post
