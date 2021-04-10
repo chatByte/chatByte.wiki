@@ -19,20 +19,22 @@
 ## Work distribution:
 
 ### Jeremy
-* unlisted post
+
 * see likes for foreign posts
 * HeroKu connection with ourself
 
 ### Youwei 
+* unlisted post
 * Done
    * (edit post) 
    * (all_posts API)
-* reshare post (handle source and origin) 
-   * (create a post: origin & source is the original post id, reshare a post: source change to current author)
+   * (reshare post (handle source and origin)) 
+
 
 
 ### Siyuan
-* reshare post (handle source and origin)
+
+
 
 
 ### Ruohan 
