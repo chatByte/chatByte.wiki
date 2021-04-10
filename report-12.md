@@ -47,7 +47,7 @@
 
 ### Ruohan 
 * Like comment
-   *(Like comment frontend)
+   * (Like comment frontend)
 * Edit post dropdown cannot show properly
 * unlisted full URL can be direct to a specific page (HTML)
 
