@@ -28,8 +28,9 @@
 
 
 ### Youwei 
+* done
+  * (Like comment backend)
 * Like comment
-    * (Like comment backend)
     * (Like comment server)
 
 * my posts comment duplicate in remote
