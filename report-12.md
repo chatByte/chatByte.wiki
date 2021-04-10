@@ -34,7 +34,7 @@
   * (Like comment server)
   * (Like comment frontend)
 
-* my posts comment duplicate in remote
+   * my posts comment duplicate in remote
 * Edit post category should not be list (Views.py)
 * like summary change it to some one like it: front end (View.py)
 * origin should be post ID
