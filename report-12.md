@@ -29,11 +29,10 @@
 
 ### Youwei 
 * done
+  * Like comment
   * (Like comment backend)
   * (Like comment server)
   * (Like comment frontend)
-* Like comment
-
 
 * my posts comment duplicate in remote
 * Edit post category should not be list (Views.py)
