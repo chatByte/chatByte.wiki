@@ -39,8 +39,8 @@
    *(categories drop down )
    * origin should be post ID
    * Edit post category should be list (Views.py)
-    * reshare should not share unlisted
-* Edit post should be limited filed
+   * reshare should not share unlisted
+   * Edit post should be limited filed
 
 
 
