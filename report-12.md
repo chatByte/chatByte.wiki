@@ -7,7 +7,7 @@
 ## process queue:
 
 * see likes for foreign posts, remote
-* comment ordering
+
 
 
 
@@ -36,9 +36,11 @@
 
    * my posts comment duplicate in remote
    * like summary change it to some one like it: front end (View.py)
+   *(categories drop down )
 * Edit post category should be list (Views.py)
-*(categories drop down )
+
 * origin should be post ID
+* comment ordering
 
 
 ### Siyuan
