@@ -49,7 +49,7 @@
 
 
 ### Ruohan 
-* Edit post dropdown cannot show properly
+
 * unlisted full URL can be direct to a specific page (HTML)
 
 ### Yuxin
