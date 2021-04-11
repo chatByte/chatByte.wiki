@@ -38,8 +38,10 @@
    * like summary change it to some one like it: front end (View.py)
    *(categories drop down )
    * origin should be post ID
-* reshare should not share unlisted
-* Edit post category should be list (Views.py)
+   * Edit post category should be list (Views.py)
+    * reshare should not share unlisted
+* Edit post should be limited filed
+
 
 
 
