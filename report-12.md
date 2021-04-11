@@ -37,16 +37,19 @@
    * my posts comment duplicate in remote
    * like summary change it to some one like it: front end (View.py)
    *(categories drop down )
+   * origin should be post ID
+* reshare should not share unlisted
 * Edit post category should be list (Views.py)
 
-* origin should be post ID
-* comment ordering
+
+
 
 
 ### Siyuan
 * testing and screen shoot -> Heroku testing
-* reshare should not share unlisted
 * And the rest of tasks that need helped
+* comment ordering
+
 
 
 
