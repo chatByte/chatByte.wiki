@@ -26,8 +26,7 @@ Welcome to the chatByte wiki!
 * [Report 12](https://github.com/chatByte/chatByte/wiki/report-12)
 
 ## Documentations
-* [Resources](https://github.com/chatByte/chatByte/wiki/Resources)
-* [Reference](https://github.com/chatByte/chatByte/wiki/Reference)
+* [Resources & Reference](https://github.com/chatByte/chatByte/wiki/Resources)
 
 ## Tree
 * [tree](https://github.com/chatByte/chatByte/wiki/tree)
