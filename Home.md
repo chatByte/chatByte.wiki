@@ -10,6 +10,8 @@ Welcome to the chatByte wiki!
 * [User Interface Mockups](https://github.com/chatByte/chatByte/blob/main/doc/Blank_diagram_v0.pdf)
 * [UML Class Diagram](https://github.com/chatByte/chatByte/wiki/UML-Class-Diagram)
 * [Presentation outline](https://docs.google.com/document/d/1aq-Vi3j82Cb9pnZzEak-vM6BxMMidtnhw9UIVLV4cKs/edit?usp=sharing)
+* [Video demo ](https://github.com/chatByte/chatByte/wiki/Video-presentation)
+
 
 ## Meeting reports
 * [Report 1](https://github.com/chatByte/chatByte/wiki/report-1)
